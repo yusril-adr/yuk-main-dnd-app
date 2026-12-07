@@ -5,6 +5,7 @@ const MAIN_API_PATH = {
     ME_EXPERIENCE_POINTS: "/api/v1/auth/me/experience-points",
     ME_POINTS: "/api/v1/auth/me/points",
     SWITCH_ROLE: "/api/v1/auth/switch-role",
+    REQUEST_DM: "/api/v1/auth/me/request-dm",
     PROFILE: "/api/v1/auth/profile",
     PASSWORD: "/api/v1/auth/password",
   },

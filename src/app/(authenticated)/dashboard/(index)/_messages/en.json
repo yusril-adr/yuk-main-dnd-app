@@ -1,5 +1,16 @@
 {
   "title": "Dashboard",
   "welcome": "Welcome, {{name}}",
-  "loggedAs": "You're currently logged as"
+  "loggedAs": "You're currently logged as",
+  "requestDm": {
+    "prompt": "Want to post stories?",
+    "action": "Become a DM",
+    "dialogTitle": "Become a Dungeon Master?",
+    "dialogDescription": "This adds the Dungeon Master role to your account. You can then switch to that role when you want to run a story.",
+    "confirm": "Become a DM",
+    "cancel": "Cancel",
+    "toastSuccess": "You are now a Dungeon Master",
+    "toastHint": "Switch to that role to start creating stories.",
+    "switchRole": "Switch role"
+  }
 }
