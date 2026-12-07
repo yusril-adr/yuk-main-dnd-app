@@ -5,6 +5,7 @@ import AppBreadcrumb from "@/app/_components/app-breadcrumb";
 import { useAuthContext } from "@/app/_hooks/use-auth-context";
 import { useT } from "@/app/_hooks/use-t";
 import { DASHBOARD_HOME_MESSAGES } from "@/app/(authenticated)/dashboard/(index)/_messages";
+import RequestDmPrompt from "@/app/(authenticated)/dashboard/(index)/_components/request-dm-prompt";
 
 export default function DashboardPageClient() {
   const { auth } = useAuthContext();
@@ -37,6 +38,8 @@ export default function DashboardPageClient() {
                 {auth?.selected_role?.name ?? "Player"}
               </span>
             </h3>
+
+            <RequestDmPrompt />
           </div>
         </div>
       </main>
