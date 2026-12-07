@@ -1,5 +1,16 @@
 {
   "title": "Dashboard",
   "welcome": "Selamat datang, {{name}}",
-  "loggedAs": "Kamu sedang masuk sebagai"
+  "loggedAs": "Kamu sedang masuk sebagai",
+  "requestDm": {
+    "prompt": "Mau posting cerita?",
+    "action": "Jadi DM",
+    "dialogTitle": "Jadi Dungeon Master?",
+    "dialogDescription": "Ini akan menambahkan role Dungeon Master ke akunmu. Setelah itu, kamu bisa beralih ke role tersebut saat ingin menjalankan story.",
+    "confirm": "Jadi DM",
+    "cancel": "Batal",
+    "toastSuccess": "Kamu sekarang menjadi Dungeon Master",
+    "toastHint": "Beralih ke role tersebut untuk mulai membuat story.",
+    "switchRole": "Ganti role"
+  }
 }
