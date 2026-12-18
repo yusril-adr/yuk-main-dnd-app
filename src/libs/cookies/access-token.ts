@@ -1,6 +1,6 @@
 import CONFIG from "@/common/constants/config";
 
-const COOKIE_OPTIONS = "path=/; max-age=604800; SameSite=Lax";
+export const COOKIE_OPTIONS = "path=/; max-age=604800; SameSite=Lax";
 
 const AccessToken = {
   get(): string | null {

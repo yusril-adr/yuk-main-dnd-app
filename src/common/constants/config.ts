@@ -15,6 +15,7 @@ const CONFIG = {
 
   COOKIE: {
     ACCESS_TOKEN_KEY: "access_token",
+    REFRESH_TOKEN_KEY: "refresh_token",
     LOCALE_KEY: "locale",
   },
 
