@@ -7,6 +7,7 @@ import type { TLoginPayload } from "@/api/main/modules/auth/login/types/login-pa
 import type { TLoginResponse } from "@/api/main/modules/auth/login/types/login-response";
 import type { TMainApiResponse } from "@/api/main/types/response";
 import AccessToken from "@/libs/cookies/access-token";
+import RefreshToken from "@/libs/cookies/refresh-token";
 import { useT } from "@/app/_hooks/use-t";
 import { LOGIN_MESSAGES } from "@/app/login/_messages";
 
@@ -31,6 +32,11 @@ export function useLogin(
     onSuccess: async (data, ...args) => {
       const responseData = data.data.data;
       AccessToken.set(responseData.access_token);
+      if (responseData.refresh_token) {
+        RefreshToken.set(responseData.refresh_token);
+      } else {
+        RefreshToken.remove();
+      }
 
       toast.dismiss();
       toast.success(t("toast.success"));
