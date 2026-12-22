@@ -189,6 +189,12 @@
     --border: #8a6a3b;
     color: #2b2116;
   }
+  /* CardContent's default gap-3 is a fixed 12px, which does not shrink on the
+     63mm print and pushes "Guild member since" onto the bottom frame. Scale it
+     with the card instead (12px of the 360px screen card content width). */
+  body:has([data-print-root]) [data-print-face] [data-slot="card-content"] {
+    gap: 3.34cqw;
+  }
   /* Back on its own page, mirrored to the top-right so it lines up with the
      front (top-left) when printed duplex and flipped on the long edge */
   body:has([data-print-root]) [data-print-face="back"] {
