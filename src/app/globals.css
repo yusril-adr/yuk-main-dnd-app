@@ -144,6 +144,11 @@
   body {
     background: #fff !important;
   }
+  /* Firefox ignores break-before on the back face while body is a flex
+     column, so both faces land on one page. Chrome is unaffected. */
+  body:has([data-print-root]) {
+    display: block !important;
+  }
   /* Drop everything that is neither an ancestor of the root nor inside it */
   body:has([data-print-root])
     *:not([data-print-root], [data-print-root] *, :has([data-print-root])) {
@@ -188,6 +193,12 @@
     --muted: #e6d8b8;
     --border: #8a6a3b;
     color: #2b2116;
+  }
+  /* CardContent's default gap-3 is a fixed 12px, which does not shrink on the
+     63mm print and pushes "Guild member since" onto the bottom frame. Scale it
+     with the card instead (12px of the 360px screen card content width). */
+  body:has([data-print-root]) [data-print-face] [data-slot="card-content"] {
+    gap: 3.34cqw;
   }
   /* Back on its own page, mirrored to the top-right so it lines up with the
      front (top-left) when printed duplex and flipped on the long edge */
