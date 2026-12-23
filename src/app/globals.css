@@ -200,6 +200,96 @@
   body:has([data-print-root]) [data-print-face] [data-slot="card-content"] {
     gap: 3.34cqw;
   }
+  /* Some Firefox print paths resolve cqw against the page instead of the
+     card, so every cqw size grows about 3x: the header wraps, the avatar
+     photo fills the card, and the rest is pushed out. Pin the printed sizes
+     to the px values cqw gives on the 63mm card (1cqw = 2.181px), so print
+     no longer depends on container units. Screen is untouched. */
+  body:has([data-print-root]) [data-print-face] [data-slot="card-content"] {
+    gap: 7.29px;
+    padding-inline: 8.72px;
+  }
+  body:has([data-print-root]) [data-print-face] .text-\[3\.4cqw\] {
+    font-size: 7.42px;
+  }
+  body:has([data-print-root]) [data-print-face] .text-\[3\.6cqw\] {
+    font-size: 7.85px;
+  }
+  body:has([data-print-root]) [data-print-face] .text-\[3\.8cqw\] {
+    font-size: 8.29px;
+  }
+  body:has([data-print-root]) [data-print-face] .text-\[4\.2cqw\] {
+    font-size: 9.16px;
+  }
+  body:has([data-print-root]) [data-print-face] .text-\[4\.8cqw\] {
+    font-size: 10.47px;
+  }
+  body:has([data-print-root]) [data-print-face] .text-\[5cqw\] {
+    font-size: 10.91px;
+  }
+  body:has([data-print-root]) [data-print-face] .text-\[8cqw\] {
+    font-size: 17.45px;
+  }
+  body:has([data-print-root]) [data-print-face] .text-\[9cqw\] {
+    font-size: 19.63px;
+  }
+  body:has([data-print-root]) [data-print-face] .size-\[4\.8cqw\] {
+    width: 10.47px;
+    height: 10.47px;
+  }
+  body:has([data-print-root]) [data-print-face] .gap-\[1\.5cqw\] {
+    gap: 3.27px;
+  }
+  body:has([data-print-root]) [data-print-face] .gap-\[2cqw\] {
+    gap: 4.36px;
+  }
+  body:has([data-print-root]) [data-print-face] .gap-\[4cqw\] {
+    gap: 8.72px;
+  }
+  body:has([data-print-root]) [data-print-face] .px-\[2cqw\] {
+    padding-inline: 4.36px;
+  }
+  body:has([data-print-root]) [data-print-face] .py-\[0\.6cqw\] {
+    padding-block: 1.31px;
+  }
+  body:has([data-print-root]) [data-print-face] .-mt-\[1cqw\] {
+    margin-top: -2.18px;
+  }
+  body:has([data-print-root]) [data-print-face] .-mt-\[2cqw\] {
+    margin-top: -4.36px;
+  }
+  body:has([data-print-root]) [data-print-face] .min-h-\[5cqw\] {
+    min-height: 10.91px;
+  }
+  body:has([data-print-root])
+    [data-print-face]
+    .\[\&_\[data-slot\=progress-track\]\]\:h-\[2cqw\]
+    [data-slot="progress-track"] {
+    height: 4.36px;
+  }
+  /* Front */
+  body:has([data-print-root])
+    [data-print-face="front"]
+    [data-slot="card-content"] {
+    padding-block: 7.63px;
+  }
+  body:has([data-print-root]) [data-print-face] [data-slot="avatar"] {
+    width: 92.48px;
+    height: 92.48px;
+    padding: 2.62px;
+  }
+  /* Back */
+  body:has([data-print-root])
+    [data-print-face="back"]
+    [data-slot="card-content"] {
+    padding-block: 10.91px;
+  }
+  body:has([data-print-root]) [data-print-face="back"] svg {
+    width: 91.61px;
+  }
+  body:has([data-print-root]) [data-print-face="back"] .w-\[30cqw\]\! {
+    width: 65.44px !important;
+  }
   /* Back on its own page, mirrored to the top-right so it lines up with the
      front (top-left) when printed duplex and flipped on the long edge */
   body:has([data-print-root]) [data-print-face="back"] {
