@@ -125,6 +125,9 @@ const CONFIG = {
         EVENT: {
           ALL: () => [...CONFIG.QUERY_KEY.MAIN_API.ALL(), "event"],
         },
+        CRON: {
+          ALL: () => [...CONFIG.QUERY_KEY.MAIN_API.ALL(), "cron"],
+        },
       },
     },
   },

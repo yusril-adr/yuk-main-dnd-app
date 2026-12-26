@@ -1,0 +1,33 @@
+{
+  "breadcrumb": {
+    "appSettings": "App Settings",
+    "cron": "Cron"
+  },
+  "title": "Cron",
+  "description": "Scheduled jobs and their next run time.",
+  "nextRun": "Next run",
+  "noNextRun": "Not scheduled",
+  "runNow": "Run now",
+  "skeleton": {
+    "loadingAria": "Loading cron jobs"
+  },
+  "empty": {
+    "title": "No cron jobs",
+    "description": "There are no scheduled jobs yet."
+  },
+  "error": {
+    "title": "Couldn't load cron jobs",
+    "description": "Something went wrong. Please try again.",
+    "retry": "Try again"
+  },
+  "runDialog": {
+    "title": "Run {{name}} now?",
+    "description": "The job will be queued and run in the background.",
+    "cancel": "Cancel",
+    "confirm": "Run now"
+  },
+  "toast": {
+    "running": "Queueing cron job...",
+    "queued": "Cron job queued"
+  }
+}

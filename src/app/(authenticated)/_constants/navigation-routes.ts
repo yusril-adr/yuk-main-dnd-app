@@ -6,6 +6,7 @@ import {
   ShieldUser,
   Swords,
   Tent,
+  Timer,
   Users,
   UserShield,
 } from "lucide-react";
@@ -85,6 +86,18 @@ const NAV_ROUTES: TNavSidebar[] = [
         icon: Scale,
         path: "/dashboard/master/goods",
         authorizedPermissions: [PermissionEnum.GOODS_VIEW],
+      },
+    ],
+  },
+  {
+    title: "App Settings",
+    variant: NavSidebarVariantEnum.LABEL,
+    children: [
+      {
+        title: "Cron",
+        icon: Timer,
+        path: "/dashboard/app-settings/cron",
+        authorizedPermissions: [PermissionEnum.CRONS_VIEW],
       },
     ],
   },
