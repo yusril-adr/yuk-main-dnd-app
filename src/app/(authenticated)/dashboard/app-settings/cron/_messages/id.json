@@ -1,0 +1,33 @@
+{
+  "breadcrumb": {
+    "appSettings": "Pengaturan Aplikasi",
+    "cron": "Cron"
+  },
+  "title": "Cron",
+  "description": "Daftar job terjadwal dan waktu jalan berikutnya.",
+  "nextRun": "Jalan berikutnya",
+  "noNextRun": "Tidak terjadwal",
+  "runNow": "Jalankan sekarang",
+  "skeleton": {
+    "loadingAria": "Memuat job cron"
+  },
+  "empty": {
+    "title": "Belum ada job cron",
+    "description": "Belum ada job terjadwal."
+  },
+  "error": {
+    "title": "Gagal memuat job cron",
+    "description": "Terjadi kesalahan. Silakan coba lagi.",
+    "retry": "Coba lagi"
+  },
+  "runDialog": {
+    "title": "Jalankan {{name}} sekarang?",
+    "description": "Job akan dimasukkan ke antrean dan berjalan di latar belakang.",
+    "cancel": "Batal",
+    "confirm": "Jalankan sekarang"
+  },
+  "toast": {
+    "running": "Memasukkan job cron ke antrean...",
+    "queued": "Job cron masuk antrean"
+  }
+}
