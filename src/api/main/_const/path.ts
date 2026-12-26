@@ -146,6 +146,10 @@ const MAIN_API_PATH = {
       AVAILABLE_USERS: (id: string) =>
         `/api/v1/master/events/${id}/available-users`,
     },
+    CRON: {
+      DEFAULT: "/api/v1/master/crons",
+      RUN: (key: string) => `/api/v1/master/crons/${key}`,
+    },
   },
 };
 
