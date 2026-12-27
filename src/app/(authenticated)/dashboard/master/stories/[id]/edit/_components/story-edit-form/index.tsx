@@ -37,6 +37,10 @@ import { StoryLocationTypeEnum } from "@/api/main/modules/master/stories/enums/s
 import { applyValidationErrors } from "@/utils/validation-helper";
 import { toCamelCase } from "@/utils/format-text";
 import dayjs from "@/libs/dayjs";
+import {
+  CALENDAR_END_MONTH,
+  CALENDAR_START_MONTH,
+} from "@/common/constants/calendar";
 import { cn } from "cn";
 import StoryBannerField from "@/app/(authenticated)/dashboard/master/stories/_components/story-banner-field";
 import StoryEditFormActions from "./story-edit-form-actions";
@@ -535,6 +539,8 @@ export default function StoryEditForm({
                         <Calendar
                           mode="single"
                           captionLayout="dropdown"
+                          startMonth={CALENDAR_START_MONTH}
+                          endMonth={CALENDAR_END_MONTH}
                           locale={dateFnsLocale}
                           selected={
                             field.value ? new Date(field.value) : undefined
