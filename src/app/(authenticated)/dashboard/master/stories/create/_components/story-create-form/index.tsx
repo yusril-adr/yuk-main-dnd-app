@@ -504,6 +504,9 @@ export default function StoryCreateForm({
                           captionLayout="dropdown"
                           startMonth={CALENDAR_START_MONTH}
                           endMonth={CALENDAR_END_MONTH}
+                          defaultMonth={
+                            field.value ? new Date(field.value) : undefined
+                          }
                           locale={dateFnsLocale}
                           selected={
                             field.value ? new Date(field.value) : undefined
