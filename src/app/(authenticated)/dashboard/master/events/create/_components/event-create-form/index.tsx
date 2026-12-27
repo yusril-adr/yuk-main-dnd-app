@@ -36,6 +36,10 @@ import { EventLocationTypeEnum } from "@/api/main/modules/master/events/enums/ev
 import { applyValidationErrors } from "@/utils/validation-helper";
 import { toCamelCase } from "@/utils/format-text";
 import dayjs from "@/libs/dayjs";
+import {
+  CALENDAR_END_MONTH,
+  CALENDAR_START_MONTH,
+} from "@/common/constants/calendar";
 import { cn } from "cn";
 import EventBannerField from "@/app/(authenticated)/dashboard/master/events/_components/event-banner-field";
 import EventCreateFormActions from "./event-create-form-actions";
@@ -428,6 +432,11 @@ export default function EventCreateForm({
                         <Calendar
                           mode="single"
                           captionLayout="dropdown"
+                          startMonth={CALENDAR_START_MONTH}
+                          endMonth={CALENDAR_END_MONTH}
+                          defaultMonth={
+                            field.value ? new Date(field.value) : undefined
+                          }
                           locale={dateFnsLocale}
                           selected={
                             field.value ? new Date(field.value) : undefined
